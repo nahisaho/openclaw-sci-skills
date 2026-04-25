@@ -1,0 +1,9 @@
+{
+  "id": "openclaw-co-scientist",
+  "name": "OpenClaw Co-Scientist",
+  "description": "Co-Scientist skill suite converted from GitHub Copilot CLI format for OpenClaw.",
+  "version": "1.0.0",
+  "skills": [
+    "./skills/co-scientist"
+  ]
+}
